@@ -20,5 +20,5 @@ Dwarf Fortress has a long standing tradition of creative fiction accompanying it
 
 For assistance, help, or anything else get ahold of us on irc or via tilde mail.
 
-selfsame
-jumblesale
+* selfsame
+* jumblesale
