@@ -1,4 +1,24 @@
-# the world of Ilasnïr (translation unknown)
+# The world of Ilasnïr (translation unknown)
+
+We have decided to use this repo for a dwarf fortress succession game, still using the same world.
+
+For more information and discussion, see also the BBJ tread.
+
+## Truthfulstandards
+
+Truthfulstandards is a succesion fortress.
+All participants have one in-game year to rule over the fortress.
+
+If you want to join, leave a message on the BBJ tread or ask one of the participants.
+You can also ask have a dwarf named after you.
+
+### Year 1: Troido
+
+On the 15th of Galena in the year 250 Troido started the founding of the outpust Truthfulstandards.
+The journal can be read here: [Truthfulstandards](truthfullstandards_year_1/narrative.md)
+
+
+# Old repo description
 
 This repo hosts a dwarf fortress save file.  Players contribute to the world by taking turns playing the game, either in fortress or adventurer mode, then passing it on to the next contributor.
 

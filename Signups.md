@@ -2,7 +2,7 @@
 
 ### current player
 
-* ________
+* Troido
 
 ### list
 * --------
