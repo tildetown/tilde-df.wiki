@@ -15,7 +15,7 @@ You can also have a dwarf named after you.
 ### Year 1: Troido
 
 On the 15th of Galena in the year 250 Troido started the founding of the outpust Truthfulstandards.
-The journal can be read here: [Truthfulstandards](narrative_troido)
+The journal can be read here: [Truthfulstandards](https://tilde.town/~troido/dwarffortress/index.html)
 
 
 # Old repo description
