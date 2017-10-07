@@ -10,12 +10,12 @@ Truthfulstandards is a succesion fortress.
 All participants have one in-game year to rule over the fortress.
 
 If you want to join, leave a message on the BBJ tread or ask one of the participants.
-You can also ask have a dwarf named after you.
+You can also have a dwarf named after you.
 
 ### Year 1: Troido
 
 On the 15th of Galena in the year 250 Troido started the founding of the outpust Truthfulstandards.
-The journal can be read here: [Truthfulstandards](truthfulstandards_year_1/narrative.md)
+The journal can be read here: [Truthfulstandards](narrative_troido.md)
 
 
 # Old repo description
